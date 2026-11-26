@@ -1,7 +1,10 @@
 This is my open source stimuli folder for esquared. I put this on GitHub, so that I can call the audio vars in my script.
 
+/images
+- all my images for my task
+
 /voiceClips
-- has all the files/code you need to generate audio with https://elevenlabs.io
+- has all the files/code you need to generate audio with https://elevenlabs.io (including all files listed below)
 
 instructions_generate_audio.txt
 - instructions for how to run the generate audio files
